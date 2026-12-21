@@ -1,0 +1,15 @@
+# credencial e dados de clientes: NUNCA vão para o Git
+.env
+processos.txt
+pendentes.txt
+relatorio*.csv
+cartas/
+erros/
+
+# ambiente e build
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+.DS_Store
